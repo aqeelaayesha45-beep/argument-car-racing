@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Argument Car Runner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="start-screen" id="startScreen">
+  <h2>🚗 Argument Car Runner</h2>
+  <button onclick="startGame()">START</button>
+</div>
+
+<h1>🚗 Argument Car Runner</h1>
+<div class="score">Skor: <span id="score">0</span></div>
+<p id="question" class="question"></p>
+
+<div class="game">
+
+  <div class="city"></div>
+
+  <!-- Pohon kiri -->
+  <div class="side left">🌳🌲🌳🌲🌳</div>
+
+  <!-- Jalan -->
+  <div class="road">
+    <div class="player" id="player">🚗</div>
+  </div>
+
+  <!-- Pohon kanan -->
+  <div class="side right">🌲🌳🌲🌳🌲</div>
+
+</div>
+
+<div class="gameover" id="gameover">
+  <h2 id="endTitle">FINISH 🎉</h2>
+  <p>Skor Akhir: <span id="finalScore"></span></p>
+  <button onclick="location.reload()">Main Lagi</button>
+</div>
+
+<div class="mobile-controls">
+  <button onclick="moveLeft()">⬅</button>
+  <button onclick="moveRight()">➡</button>
+</div>
+
+<audio id="bgm" loop>
+  <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_7c2d5f7c7c.mp3?filename=fast-furious-112191.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
